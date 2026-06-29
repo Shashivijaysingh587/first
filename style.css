@@ -1,0 +1,13 @@
+button{
+    background-color: purple;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+body{
+    display: grid;
+    place-content: center;
+    
+}
